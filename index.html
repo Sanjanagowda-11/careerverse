@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareerVerse — Interactive Career Exploration Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Mobile Header -->
+  <header class="mobile-header">
+    <div class="brand" data-nav="landing">
+      <span class="brand-icon">◈</span>
+      <span class="brand-text">CareerVerse</span>
+    </div>
+    <button id="mobile-menu-btn" class="icon-btn" aria-label="Toggle Menu">☰</button>
+  </header>
+
+  <div class="app-shell">
+    <!-- Persistent Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand" data-nav="landing">
+          <span class="brand-icon">◈</span>
+          <span class="brand-text">CareerVerse</span>
+        </div>
+        <span class="badge-beta">Student Edition</span>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">DISCOVER</div>
+        <button class="nav-item active" data-nav="landing">
+          <span class="nav-icon">🏠</span> Home
+        </button>
+        <button class="nav-item" data-nav="onboarding">
+          <span class="nav-icon">👤</span> My Profile
+        </button>
+        <button class="nav-item" data-nav="dashboard">
+          <span class="nav-icon">📊</span> Dashboard
+        </button>
+        <button class="nav-item" data-nav="explore">
+          <span class="nav-icon">🧭</span> Explore Careers
+        </button>
+
+        <div class="nav-group-label">EXPERIENCE & PLAN</div>
+        <button class="nav-item" data-nav="trial-room">
+          <span class="nav-icon">🧪</span> Career Trial Room
+        </button>
+        <button class="nav-item" data-nav="simulator">
+          <span class="nav-icon">🗺️</span> Career Simulator
+        </button>
+        <button class="nav-item" data-nav="skill-gap">
+          <span class="nav-icon">⚖️</span> Skill Gap Analysis
+        </button>
+        <button class="nav-item" data-nav="roadmap">
+          <span class="nav-icon">🎯</span> Learning Roadmap
+        </button>
+        <button class="nav-item" data-nav="saved">
+          <span class="nav-icon">🔖</span> Saved & Progress
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-mini-card" data-nav="onboarding">
+          <div class="avatar-circle" id="sidebar-avatar">S</div>
+          <div class="user-mini-info">
+            <div class="user-mini-name" id="sidebar-username">Guest Explorer</div>
+            <div class="user-mini-sub" id="sidebar-edu">Set up your profile →</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Viewport -->
+    <main class="main-content">
+
+      <!-- 1. LANDING PAGE -->
+      <section id="view-landing" class="view active">
+        <div class="hero-banner">
+          <div class="hero-content">
+            <span class="pill-tag">✨ Experience Before You Decide</span>
+            <h1>Don't just take a quiz. <span class="gradient-text">Test-drive real careers.</span></h1>
+            <p class="hero-subtitle">
+              CareerVerse lets students explore diverse industries, complete hands-on mini simulations of actual workplace tasks, map future career branches, and build a realistic learning roadmap.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-primary btn-lg" data-nav="onboarding">Build Student Profile</button>
+              <button class="btn btn-secondary btn-lg" data-nav="trial-room">Enter Trial Room</button>
+            </div>
+            <div class="hero-trust-note">
+              <span>✓ 9 Curated Industries</span>
+              <span>✓ 4 Interactive Job Simulations</span>
+              <span>✓ Visual Pathway Branches</span>
+            </div>
+          </div>
+
+          <div class="hero-preview-card">
+            <div class="preview-header">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="preview-title">Live Preview: Career Trial Room</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-badge">Simulation #02 • UI/UX Designer</div>
+              <h4>Fix a Broken Checkout Screen</h4>
+              <p>Spot usability flaws in a cluttered mobile payment flow and select design fixes that reduce user drop-off.</p>
+              <div class="preview-metrics">
+                <div><strong>5 mins</strong><span>Est. Time</span></div>
+                <div><strong>3 Skills</strong><span>Practiced</span></div>
+                <div><strong>Hands-On</strong><span>Task Type</span></div>
+              </div>
+              <button class="btn btn-primary btn-sm full-width" data-launch-trial="ux-designer">Try This Simulation →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-block">
+          <div class="section-head">
+            <h2>How CareerVerse Works</h2>
+            <p>A structured 4-step exploration journey built for curious students.</p>
+          </div>
+          <div class="grid-4">
+            <div class="feature-card">
+              <div class="feature-num">01</div>
+              <h3>Map Your Strengths</h3>
+              <p>Select your interests, enjoyable activities, and current skills through a quick interactive setup.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-num">02</div>
+              <h3>Explore Real Roles</h3>
+              <p>Look beyond job titles—see daily tasks, tools used, workplace challenges, and related paths.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-num">03</div>
+              <h3>Enter the Trial Room</h3>
+              <p>Solve simplified, realistic scenarios in Data, UX, Cybersecurity, and Marketing with guided feedback.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-num">04</div>
+              <h3>Simulate & Plan</h3>
+              <p>Visualize branching career routes, spot skill gaps honestly, and track achievable beginner milestones.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-block">
+          <div class="section-head">
+            <h2>Explore Across 9 Domains</h2>
+            <p>Click any category to jump straight into curated career profiles.</p>
+          </div>
+          <div id="landing-categories" class="category-chips-grid"></div>
+        </div>
+
+        <div class="cta-box">
+          <div>
+            <h2>Ready to discover what work actually feels like?</h2>
+            <p>Your progress saves automatically in your browser—no account required.</p>
+          </div>
+          <button class="btn btn-primary btn-lg" data-nav="explore">Explore All Careers →</button>
+        </div>
+      </section>
+
+      <!-- 2. STUDENT ONBOARDING / PROFILE SETUP -->
+      <section id="view-onboarding" class="view">
+        <div class="page-header">
+          <div>
+            <h1>Student Profile Setup</h1>
+            <p>Tell us a bit about yourself so we can highlight relevant careers and track your skill gaps.</p>
+          </div>
+        </div>
+
+        <div class="onboarding-container card">
+          <div class="stepper-bar">
+            <div class="step-indicator active" data-step-ind="1"><span>1</span> Basics</div>
+            <div class="step-line"></div>
+            <div class="step-indicator" data-step-ind="2"><span>2</span> Interests & Activities</div>
+            <div class="step-line"></div>
+            <div class="step-indicator" data-step-ind="3"><span>3</span> Current Skills</div>
+          </div>
+
+          <form id="onboarding-form">
+            <!-- Step 1 -->
+            <div class="form-step active" data-step="1">
+              <h3>Step 1: Who are you?</h3>
+              <p class="muted-text">This personalizes your dashboard and learning roadmap.</p>
+              
+              <div class="form-group">
+                <label for="profile-name">Name or Nickname *</label>
+                <input type="text" id="profile-name" placeholder="e.g., Aarav, Maya, Sam" required />
+              </div>
+
+              <div class="form-group">
+                <label>Current Education Level *</label>
+                <div class="selectable-cards-grid" id="edu-options">
+                  <div class="select-card" data-value="High School (Class 9-12)">
+                    <strong>High School</strong>
+                    <span>Exploring streams & future degrees</span>
+                  </div>
+                  <div class="select-card" data-value="Undergraduate Student">
+                    <strong>Undergraduate</strong>
+                    <span>Building skills, projects & internships</span>
+                  </div>
+                  <div class="select-card" data-value="Recent Graduate / Beginner">
+                    <strong>Graduate / Beginner</strong>
+                    <span>Preparing for entry-level roles</span>
+                  </div>
+                  <div class="select-card" data-value="Career Switcher">
+                    <strong>Career Switcher</strong>
+                    <span>Testing new domains before pivoting</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="step-actions right">
+                <button type="button" class="btn btn-primary" id="to-step-2">Next: Interests →</button>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="form-step" data-step="2">
+              <h3>Step 2: What sparks your curiosity?</h3>
+              <p class="muted-text">Select at least 2 interests and 2 activities you genuinely enjoy.</p>
+
+              <div class="form-group">
+                <label>Fields & Topics You Want to Explore</label>
+                <div class="tag-selector" id="interest-tags"></div>
+              </div>
+
+              <div class="form-group">
+                <label>Activities You Enjoy Doing</label>
+                <div class="tag-selector" id="activity-tags"></div>
+              </div>
+
+              <div class="step-actions">
+                <button type="button" class="btn btn-secondary" id="back-to-1">← Back</button>
+                <button type="button" class="btn btn-primary" id="to-step-3">Next: Current Skills →</button>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="form-step" data-step="3">
+              <h3>Step 3: Skills you already have</h3>
+              <p class="muted-text">Pick any foundational skills you've practiced in school, hobbies, or projects. It's okay if you're just starting out!</p>
+
+              <div class="form-group">
+                <label>Select Your Existing Skills</label>
+                <div class="tag-selector" id="skill-tags"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="custom-skill-input">Add Another Skill (Optional)</label>
+                <div class="inline-input-group">
+                  <input type="text" id="custom-skill-input" placeholder="e.g., Video Editing, Excel, Public Speaking" />
+                  <button type="button" class="btn btn-secondary" id="add-custom-skill-btn">Add</button>
+                </div>
+              </div>
+
+              <div class="step-actions">
+                <button type="button" class="btn btn-secondary" id="back-to-2">← Back</button>
+                <button type="submit" class="btn btn-primary">Save Profile & Go to Dashboard ✓</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- 3. STUDENT DASHBOARD -->
+      <section id="view-dashboard" class="view">
+        <div class="page-header">
+          <div>
+            <h1 id="dash-greeting">Welcome back, Explorer!</h1>
+            <p id="dash-subtext">Your career discovery workspace and progress tracker.</p>
+          </div>
+          <button class="btn btn-secondary" data-nav="onboarding">Edit Profile</button>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-label">Saved Careers</span>
+            <strong class="stat-value" id="stat-saved-count">0</strong>
+            <span class="stat-foot" data-nav="saved">View bookmarked roles →</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Trials Completed</span>
+            <strong class="stat-value" id="stat-trials-count">0 / 4</strong>
+            <span class="stat-foot" data-nav="trial-room">Try a simulation →</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Skills Logged</span>
+            <strong class="stat-value" id="stat-skills-count">0</strong>
+            <span class="stat-foot" data-nav="skill-gap">Check skill gaps →</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Roadmap Progress</span>
+            <strong class="stat-value" id="stat-roadmap-pct">0%</strong>
+            <span class="stat-foot" data-nav="roadmap">Open learning plan →</span>
+          </div>
+        </div>
+
+        <div class="dashboard-split">
+          <div class="card">
+            <div class="card-header-flex">
+              <h3>Recommended Careers to Explore</h3>
+              <button class="btn btn-ghost btn-sm" data-nav="explore">See All 9 →</button>
+            </div>
+            <p class="muted-text small">Based on your selected interests and activities.</p>
+            <div id="dash-recommendations" class="mini-career-list"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header-flex">
+              <h3>Hands-On Career Trials</h3>
+              <button class="btn btn-ghost btn-sm" data-nav="trial-room">Trial Room →</button>
+            </div>
+            <p class="muted-text small">Experience realistic mini-tasks before committing to a path.</p>
+            <div id="dash-trials-list" class="mini-trial-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. CAREER EXPLORATION PAGE -->
+      <section id="view-explore" class="view">
+        <div class="page-header">
+          <div>
+            <h1>Explore Careers</h1>
+            <p>Filter by domain or search by skill, tool, or role to see what each career really involves.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar card">
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="career-search" placeholder="Search careers, skills (e.g. Python, Figma), or keywords..." />
+          </div>
+          <div id="category-filters" class="filter-pills"></div>
+        </div>
+
+        <div id="careers-grid" class="careers-grid"></div>
+      </section>
+
+      <!-- 5. CAREER DETAILS PAGE -->
+      <section id="view-career-detail" class="view">
+        <div class="breadcrumb-bar">
+          <button class="btn btn-ghost btn-sm" data-nav="explore">← Back to All Careers</button>
+        </div>
+        <div id="career-detail-container"></div>
+      </section>
+
+      <!-- 6. CAREER TRIAL ROOM -->
+      <section id="view-trial-room" class="view">
+        <div class="page-header">
+          <div>
+            <h1>Career Trial Room</h1>
+            <p>Step into simplified, realistic professional scenarios. Make decisions, solve problems, and reflect on whether you enjoyed the work.</p>
+          </div>
+        </div>
+
+        <div class="disclaimer-banner">
+          <strong>ℹ️ How Simulations Work:</strong> Each trial models a real entry-level task in ~5 minutes. Completing a single task helps you test your curiosity—it is not a definitive test of your lifelong potential.
+        </div>
+
+        <!-- Trial Selection Lobby -->
+        <div id="trial-lobby" class="trials-grid"></div>
+
+        <!-- Active Simulation Workspace -->
+        <div id="trial-workspace" class="trial-workspace hidden"></div>
+      </section>
+
+      <!-- 7. TRIAL RESULTS & REFLECTION PAGE -->
+      <section id="view-trial-results" class="view">
+        <div class="breadcrumb-bar">
+          <button class="btn btn-ghost btn-sm" data-nav="trial-room">← Back to Trial Room</button>
+        </div>
+        <div id="trial-results-container"></div>
+      </section>
+
+      <!-- 8. FUTURE CAREER SIMULATOR -->
+      <section id="view-simulator" class="view">
+        <div class="page-header">
+          <div>
+            <h1>Future Career Simulator</h1>
+            <p>Explore step-by-step progression milestones, specializations, and alternative career pivots.</p>
+          </div>
+          <div class="selector-control">
+            <label for="sim-career-select">Target Career:</label>
+            <select id="sim-career-select"></select>
+          </div>
+        </div>
+
+        <div id="simulator-canvas" class="simulator-canvas"></div>
+      </section>
+
+      <!-- 9. SKILL GAP ANALYSIS -->
+      <section id="view-skill-gap" class="view">
+        <div class="page-header">
+          <div>
+            <h1>Skill Gap Analysis</h1>
+            <p>Compare your profile skills and trial-demonstrated skills against what your chosen career requires.</p>
+          </div>
+          <div class="selector-control">
+            <label for="gap-career-select">Compare Against:</label>
+            <select id="gap-career-select"></select>
+          </div>
+        </div>
+
+        <div class="disclaimer-banner">
+          <strong>Note on Accuracy:</strong> Short simulations only capture a snapshot of specific tasks. Use this comparison as a friendly study guide—not an absolute measurement of your abilities.
+        </div>
+
+        <div id="skill-gap-container"></div>
+      </section>
+
+      <!-- 10. PERSONALIZED LEARNING ROADMAP -->
+      <section id="view-roadmap" class="view">
+        <div class="page-header">
+          <div>
+            <h1>Personalized Learning Roadmap</h1>
+            <p>An achievable, beginner-friendly action plan with concepts, mini-projects, and free starter resources.</p>
+          </div>
+          <div class="selector-control">
+            <label for="roadmap-career-select">Roadmap For:</label>
+            <select id="roadmap-career-select"></select>
+          </div>
+        </div>
+
+        <div id="roadmap-container"></div>
+      </section>
+
+      <!-- 11. SAVED CAREERS & MY PROGRESS -->
+      <section id="view-saved" class="view">
+        <div class="page-header">
+          <div>
+            <h1>Saved Careers & My Progress</h1>
+            <p>Review your bookmarked careers, completed simulation reflections, and overall exploration journey.</p>
+          </div>
+          <button class="btn btn-danger-outline btn-sm" id="reset-data-btn">Reset All Local Data</button>
+        </div>
+
+        <div id="saved-container"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
